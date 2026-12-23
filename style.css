@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem; font-family: system-ui, sans-serif; line-height: 1.8; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+footer { margin-top: 3rem; font-size: 0.9rem; }
